@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gaming Hub</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:white;
+            color:#111;
+            text-align:center;
+        }
+
+        h1{
+            color:#1b5e20;
+        }
+
+        .nav{
+            margin-top:10px;
+        }
+
+        /* ✅ MODERN NAV BUTTONS (like reference site) */
+        .nav button{
+            margin:6px;
+            padding:10px 22px;
+            border:none;
+            border-radius:20px;
+            background:#43a047;
+            color:white;
+            cursor:pointer;
+            font-size:14px;
+            font-weight:500;
+            transition:0.2s ease;
+            box-shadow:0 1px 3px rgba(0,0,0,0.12);
+        }
+
+        .nav button:hover{
+            background:#388e3c;
+            transform:translateY(-1px);
+            box-shadow:0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        .nav button:active{
+            transform:scale(0.98);
+        }
+
+        /* PAGE SYSTEM KEPT SAME */
+        .page{
+            display:none;
+            padding:20px;
+        }
+
+        .active{
+            display:block;
+        }
+
+        /* ❌ REMOVED DARK BOX STYLE */
+        .box{
+            margin:20px auto;
+            padding:0;
+            width:75%;
+            background:transparent;
+            border-radius:0;
+            box-shadow:none;
+        }
+
+        input, select{
+            padding:10px;
+            margin:8px;
+            width:80%;
+            border:1px solid #ccc;
+            border-radius:6px;
+        }
+
+        button.action{
+            padding:10px 22px;
+            background:#43a047;
+            border:none;
+            border-radius:20px;
+            color:white;
+            cursor:pointer;
+            font-weight:500;
+            transition:0.2s ease;
+        }
+
+        button.action:hover{
+            background:#388e3c;
+            transform:translateY(-1px);
+        }
+
+        button.action:active{
+            transform:scale(0.98);
+        }
+
+        ul{
+            text-align:left;
+            display:inline-block;
+        }
+
+        .caption{
+            color:#444;
+            font-size:14px;
+            margin-top:8px;
+        }
+
+        .section{
+            margin-top:15px;
+            padding:10px;
+        }
+
+        video, audio{
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Gaming Hub</h1>
+
+<div class="nav">
+    <button onclick="show('home')">Home</button>
+    <button onclick="show('games')">Games</button>
+    <button onclick="show('media')">Media</button>
+    <button onclick="show('login')">Login</button>
+    <button onclick="show('profile')">Profile</button>
+    <button onclick="show('contact')">Contact Us</button>
+</div>
+
+<hr>
+
+<!-- HOME -->
+<div id="home" class="page active">
+    <div class="box">
+        <h2>Welcome Gamer</h2>
+        <p class="caption">Play. Compete. Win.</p>
+        <p class="caption">Best platform for Action, Racing & Adventure games</p>
+        <p class="caption">Join millions of players worldwide</p>
+
+        <img src="game logo.jpg" width="250">
+
+        <p class="caption">Level up your gaming experience every day</p>
+    </div>
+</div>
+
+<!-- GAMES -->
+<div id="games" class="page">
+    <div class="box">
+        <h2>Games List</h2>
+
+        <h3>Action Games</h3>
+        <ul>
+            <li>PUBG</li><li>COD</li><li>Free Fire</li><li>Fortnite</li>
+            <li>Valorant</li><li>Apex Legends</li><li>CS GO</li>
+            <li>GTA V</li><li>Battlefield</li><li>Far Cry</li>
+        </ul>
+
+        <h3>Racing Games</h3>
+        <ul>
+            <li>Asphalt 9</li><li>NFS Heat</li><li>Forza Horizon</li>
+            <li>F1 23</li><li>Real Racing</li><li>Project Cars</li>
+            <li>Dirt Rally</li><li>Burnout</li><li>Trackmania</li>
+            <li>CarX Drift</li>
+        </ul>
+
+        <h3>Adventure Games</h3>
+        <ul>
+            <li>Minecraft</li><li>Roblox</li><li>Terraria</li>
+            <li>God of War</li><li>Witcher 3</li><li>Skyrim</li>
+            <li>Red Dead Redemption</li><li>Horizon Zero Dawn</li>
+            <li>Uncharted</li><li>Elden Ring</li>
+        </ul>
+    </div>
+</div>
+
+<!-- MEDIA -->
+<div id="media" class="page">
+    <div class="box">
+        <h2>Media</h2>
+
+        <video width="300" controls>
+            <source src="gameplay.mp4">
+        </video>
+
+        <br><br>
+
+        <audio controls>
+            <source src="gameplay.mp3">
+        </audio>
+    </div>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="page">
+    <div class="box">
+
+        <h2>Login</h2>
+
+        <p class="caption">Aadhar card required for 18+ games access</p>
+
+        <input type="text" placeholder="Username"><br>
+        <input type="password" placeholder="Password"><br>
+
+        <select>
+            <option>Normal Games</option>
+            <option>18+ Games Access</option>
+        </select><br>
+
+        <input type="file"><br>
+
+        <button class="action">Login</button>
+    </div>
+</div>
+
+<!-- PROFILE -->
+<div id="profile" class="page">
+    <div class="box">
+
+        <h2>Profile</h2>
+
+        <input type="text" placeholder="Name"><br>
+
+        <div class="section">
+            <input type="radio" name="g"> PC
+            <input type="radio" name="g"> Mobile
+        </div>
+
+        <div class="section">
+            <input type="checkbox"> PUBG
+            <input type="checkbox"> COD
+            <input type="checkbox"> GTA V
+            <input type="checkbox"> Minecraft
+            <input type="checkbox"> Valorant
+        </div>
+
+        <input type="file"><br>
+
+        <button class="action">Save Profile</button>
+
+        <hr>
+
+        <h3>Settings</h3>
+
+        <input type="password" placeholder="Old Password"><br>
+        <input type="password" placeholder="New Password"><br>
+        <input type="password" placeholder="Confirm Password"><br>
+
+        <button class="action">Update Password</button>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+    <div class="box">
+
+        <h2>Contact Us</h2>
+
+        <p class="caption">We are here to help you anytime</p>
+
+        <p><b>Mobile:</b> 9421561860</p>
+        <p><b>Email:</b> gaminghub@gmail.com</p>
+
+        <p class="caption">Office Hours: 10 AM - 6 PM</p>
+        <p class="caption">Response Time: Within 24 Hours</p>
+
+    </div>
+</div>
+
+<script>
+function show(page){
+    let pages = document.querySelectorAll('.page');
+    pages.forEach(p => p.classList.remove('active'));
+    document.getElementById(page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
